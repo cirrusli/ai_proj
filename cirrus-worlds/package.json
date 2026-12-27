@@ -1,0 +1,20 @@
+{
+  "name": "cirrus-worlds",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc --noEmit && node build.mjs",
+    "start": "npm run build && python serve.py",
+    "test": "python -m unittest discover -s tests -v"
+  },
+  "dependencies": {
+    "@sparkjsdev/spark": "2.5.0",
+    "three": "0.188.0"
+  },
+  "devDependencies": {
+    "@types/three": "0.188.0",
+    "esbuild": "0.25.12",
+    "typescript": "5.9.3"
+  }
+}

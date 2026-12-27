@@ -1,0 +1,149 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  background: #171b36;
+  color: #fff;
+  margin: 0;
+  font:
+    14px system-ui,
+    sans-serif;
+  overflow: hidden;
+  user-select: none;
+}
+canvas,
+body:after {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  touch-action: none;
+  cursor: grab;
+}
+canvas:active {
+  cursor: grabbing;
+}
+body:after {
+  content: "";
+  pointer-events: none;
+  background: linear-gradient(#080e2844, transparent 20% 69%, #080a24b8);
+  z-index: 1;
+}
+header,
+footer,
+nav,
+strong,
+aside {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+header,
+footer {
+  position: fixed;
+  z-index: 2;
+  left: 5vw;
+  right: 5vw;
+  justify-content: space-between;
+  pointer-events: none;
+}
+header {
+  top: max(5vh, env(safe-area-inset-top));
+}
+strong {
+  font-size: 18px;
+  letter-spacing: -0.5px;
+}
+footer {
+  bottom: max(6vh, env(safe-area-inset-bottom));
+  align-items: end;
+}
+section {
+  min-width: 0;
+}
+h1 {
+  font-family: Georgia, "Songti SC", serif;
+  font-weight: 400;
+  font-size: clamp(24px, 3.2vw, 54px);
+  margin: 8px 0 0;
+  letter-spacing: 0.06em;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  overflow: hidden;
+}
+small {
+  font: 11px monospace;
+  letter-spacing: 0.15em;
+  color: #ffdfbf;
+}
+button,
+#message {
+  color: white;
+  font: inherit;
+  border-radius: 24px;
+  border: 1px solid #ffffff54;
+  background: #18173555;
+  backdrop-filter: blur(16px);
+  padding: 10px 17px;
+  white-space: nowrap;
+}
+button {
+  cursor: pointer;
+  pointer-events: auto;
+}
+button:hover {
+  background: #56577f99;
+}
+#message {
+  position: fixed;
+  top: 17%;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 3;
+  max-width: 90%;
+  white-space: normal;
+}
+aside {
+  font-size: 13px;
+  color: #efefff;
+  gap: 22px;
+}
+.pad {
+  display: none;
+}
+@media (pointer: coarse), (max-width: 780px) {
+  .keys {
+    display: none;
+  }
+  strong {
+    font-size: 14px;
+    gap: 6px;
+  }
+  nav {
+    gap: 4px;
+  }
+  button {
+    font-size: 12px;
+    padding: 9px 11px;
+  }
+  .pad {
+    display: grid;
+    place-items: center;
+    position: fixed;
+    z-index: 2;
+    bottom: 23%;
+    left: 6%;
+    width: 98px;
+    height: 98px;
+    touch-action: none;
+    border: 1px solid #fff7;
+    border-radius: 50%;
+    background: #19224938;
+  }
+  i {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background: #fff8;
+  }
+}
