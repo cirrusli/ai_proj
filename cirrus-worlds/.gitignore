@@ -1,0 +1,8 @@
+node_modules/
+dist/
+worlds/
+__pycache__/
+.env*
+*.spz
+*.ply
+*.log
