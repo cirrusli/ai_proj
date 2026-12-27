@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-CN">
+  <meta charset="utf-8" />
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1, viewport-fit=cover"
+  />
+  <title>Cirrus Worlds · 本地漫游</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="data:," />
+  <canvas id="view" aria-label="三维场景"></canvas>
+  <header>
+    <strong
+      ><svg
+        width="33"
+        height="33"
+        viewBox="0 0 32 32"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.6"
+      >
+        <circle cx="16" cy="16" r="12" />
+        <ellipse cx="16" cy="16" rx="16" ry="5" transform="rotate(-28 16 16)" />
+        <circle cx="26" cy="6" r="2" fill="currentColor" />
+      </svg>
+      Cirrus Worlds</strong
+    >
+    <nav>
+      <button id="home" hidden>返回月湾</button>
+      <button id="load">＋ 导入场景</button
+      ><input multiple hidden id="files" type="file" accept=".spz,.ply,.json" />
+    </nav>
+  </header>
+  <div id="message" role="status" hidden></div>
+  <div class="pad" id="pad"><i></i></div>
+  <footer>
+    <section>
+      <small id="tag">01　 /　 LOCAL DEMO</small>
+      <h1 id="title">月湾回廊</h1>
+    </section>
+    <aside>
+      <span class="keys">W A S D　移动　·　Q E　升降　·　拖动环视</span>
+      <button id="reset" title="R">回到原点</button>
+    </aside>
+  </footer>
+  <script type="module" src="main.js"></script>
+</html>
